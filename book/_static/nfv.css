@@ -1,1 +1,118 @@
-div.block { display:block;clear:both;}
+/* Expands the main content column into the right outline space on desktop */
+/* @media (min-width: 1024px) {
+  .article-grid > * {
+    grid-column: page-start / page-end;
+  }
+} */
+
+.narrrow  {
+  width: fit-content ;
+  border-collapse: collapse;
+  /* border: 1px solid red ; */
+}
+
+.narrowtable {
+  width: fit-content ;
+  border-collapse: collapse;
+  /* border: 1px solid red ; */
+}
+
+.narrowtable tbody tr:nth-child(odd) {
+  background-color: #f9f9f9 ;
+}
+
+.narrowtable tbody {
+  border: 1px solid #ccc ;
+}
+
+.narrowtable th {
+  border-bottom: 1px solid blue ;
+  background-color: #f0f0f0 ;
+  border-right: 1px solid #ccc ;
+}
+
+.narrowtable td {
+  border-right: 1px solid #ccc ;
+  padding: 0.25rem 0.5rem;
+}
+
+/* .wrap {
+  float: both;
+  border: 1px solid red;
+}
+
+.myflex { 
+  display: flex; 
+  border: 1px solid green;
+}
+
+.myflexnot > * {
+  flex: none;
+  border: 1px solid blue;
+}
+ */
+
+/* div.block { display:block;clear:both;}
+
+.myst-secondary-sidebar,
+[class*="myst-outline"] {
+  display: none !important;
+}
+
+main.article-grid {
+  width: 100%;
+  max-width: 100%;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+.logic-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: start;
+  width: 100%;
+}
+
+.logic-grid > .logic-diagram,
+.logic-grid > .logic-table {
+  flex: 1 1 20rem;
+  min-width: 0;
+}
+
+.logic-diagram figure {
+  margin: 0;
+}
+
+.logic-diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.logic-grid table {
+  width: 100%;
+  margin-top: 0;
+}
+
+.logic-grid table tbody tr:nth-child(5) {
+  background: #fff3cd;
+  color: #4a3500;
+  font-weight: 700;
+}
+
+.logic-grid table tbody tr:nth-child(5) td {
+  border-top: 2px solid #b45309;
+  border-bottom: 2px solid #b45309;
+  box-shadow: inset 0 0 0 0 #b45309;
+}
+
+.logic-grid table tbody tr:nth-child(5) td:first-child {
+  border-left: 2px solid #b45309;
+  border-radius: 0.35rem 0 0 0.35rem;
+}
+
+.logic-grid table tbody tr:nth-child(5) td:last-child {
+  border-right: 2px solid #b45309;
+  border-radius: 0 0.35rem 0.35rem 0;
+} */

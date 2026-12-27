@@ -9,8 +9,7 @@ Voorgestelde wijziging welke ook bij 0 credits moet werken:
 :class: bg-primary mb-1
 :width: 600px
 ```
-````{div} block
-````
+
 Een onderzoekstactiek kan zijn:
 * hardware vectors
   * reset

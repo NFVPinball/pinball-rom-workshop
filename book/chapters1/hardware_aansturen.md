@@ -14,8 +14,7 @@ diagnostic led circuit
 Als voorbeeld het aansturen van de diagnostics led. Vanaf de led kun je twee kanten op, naar een weerstand en naar een transistor. De weerstand R29 zit aan de voeding vast en daar kunnen we dus niet veel mee. De transistor Q2 zit als schakelaar in het schema. Aan de basis hangt weerstand R28 welke weer aan een pullup hangt en aan PIA U11 CA2.
 Om de led aan te sturen moeten we dus U11-CA2 als uitgang zetten en deze uitgang hoog of laag te maken.
 
-````{div} block
-````
+
 
 ## 6821 PIA datasheet
 

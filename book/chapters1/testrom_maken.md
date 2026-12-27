@@ -1,20 +1,31 @@
 # testrom maken
-```{sidebar}
-{download}`blinky.asm<../downloads/blinky.asm>`
-```
+
+
+:::::{grid} 1 1 12 12 
+::::{grid-item}
+:columns: 6
+
+In blinky.asm zie je een heel eenvoudig programma wat de led aan U11-CA2 laat knipperen. (complete listing als download {download}`blinky.asm<../downloads/blinky.asm>`)
+
+::::
+
+::::{grid-item}
+:columns: 6
+
 ```{image} ../images/testrom_src.png
 :alt: memory-map
 :class: bg-primary mb-1
 :width: 400px
 :align: right
 ```
-In blinky.asm zie je een heel eenvoudig programma wat de led aan U11-CA2 laat knipperen. (complete listing als download)
+::::
+:::::
+
 
 De assembler welke ik gebruikt heb voor het voorbeeld is:  
 
 http://john.ccac.rwth-aachen.de:8000/as/
-````{div} block
-````
+
 Assembleer de listing naar 6800 machine code:
 ```
 d:\Pinball\aswcurr\bin\asw.exe -cpu 6800 -A blinky.asm
@@ -28,8 +39,7 @@ d:\Pinball\aswcurr\bin\asw.exe -cpu 6800 -A blinky.asm
 Als er niets fout ging wordt een blinky.p bestand aangemaakt. De flipperkast of emulator kan hier niets mee. We moeten het nog naar een bin of rom-image converteren.
 
 
-````{div} block
-````
+
 
 Converteer de code naar een rom bestand.
 ```
@@ -39,7 +49,7 @@ d:\Pinball\aswcurr\bin\p2bin.exe blinky.p
 :alt: memory-map
 :class: bg-primary mb-1
 :width: 400px
-:align: right
+:align: center
 ```
 Als we de blinky.bin over de U6 rom zetten zal de emulator hiervan opstarten omdat de resetvector $FFFE in deze rom valt.
 ```
@@ -49,14 +59,13 @@ Start pinmame met onze eigen rom:
 ```
 PinMAME_VC2012vcmd.exe hglbtrtr --rompath d:/Pinball/roms -debug
 ```
-````{div} block
-````
+
 
 ```{image} ../images/testrom_debug.png
 :alt: memory-map
 :class: bg-primary mb-1
 :width: 400px
-:align: right
+:align: center
 ```
 Bij het opstarten krijgen we een melding dat er iets mis is met de checksum, dat kunnen we negeren.
 Zoals je ziet zijn de labels en de macros  verdwenen.

@@ -1,8 +1,7 @@
 # Credits
 
 
-````{div} block
-````
+
 ```{image} ../images/2credits1.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -16,8 +15,7 @@ Ga naar search→program text en zoek alle verwijzingen naar 2b1 in de listing.
 
 
 
-````{div} block
-````
+
 ```{image} ../images/2credits2.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -33,8 +31,7 @@ In de zoekresultaten zelf zien we referenties naar 02b1 zelf, die negeren we. De
 
 
 
-````{div} block
-````
+
 ```{image} ../images/2credits3.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -45,8 +42,7 @@ In de zoekresultaten zelf zien we referenties naar 02b1 zelf, die negeren we. De
 Volg de JSR naar 5e77 en probeer te begrijpen wat daar aan de hand is.
 
 
-````{div} block
-````
+
 ```{image} ../images/2credits4.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -59,8 +55,7 @@ Drie maal hetzelfde aanroepen en opslaan in DAT_0001 tot en met DAT_0003.
 
 
 
-````{div} block
-````
+
 ```{image} ../images/2credits5.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -69,8 +64,7 @@ Drie maal hetzelfde aanroepen en opslaan in DAT_0001 tot en met DAT_0003.
 ```
 
 Volg de 5e84.
-````{div} block
-````
+
 De code kun je vertalen naar pseudo code:
 ```bash
 A=(X)
@@ -84,8 +78,7 @@ A=<9? Anders A=0
 ```
 (In de volatile ram worden alleen de hoge 4 bits gebruikt)
 
-````{div} block
-````
+
 ```{image} ../images/2credits6.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -101,8 +94,7 @@ Als je het echt goed wilt aanpakken kun je de functie ook voorzien van parameter
 
 
 
-````{div} block
-````
+
 ```{image} ../images/2credits7.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -119,8 +111,7 @@ De credits waarde wordt getest of het niet nul is. De referentie 5122(*)  is een
 
 
 
-````{div} block
-````
+
 ```{image} ../images/2credits8.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -134,8 +125,7 @@ De credits waarde wordt getest of het niet nul is. De referentie 5122(*)  is een
 
 
 
-````{div} block
-````
+
 ```{image} ../images/2credits9.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -154,8 +144,7 @@ De credits waarde wordt getest of het niet nul is. De referentie 5122(*)  is een
 
 
 
-````{div} block
-````
+
 ```{image} ../images/2credits10.png
 :alt: memory-map
 :class: bg-primary mb-1

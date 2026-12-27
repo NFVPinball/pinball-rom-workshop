@@ -10,13 +10,13 @@ Een programma bestaat uit de volgende structuur:
 ```
 Voorbeeld:
 ```
-START: 	LDAA	#4	;A=4
-	LDAB	#2	;B=2
-	ABA		;A=A+B
-	STAA	$0	; sla A op in adres 0
-.LOOP	DECA		; A=A-1
-	BNE	.LOOP	; als A!=0 dan ga naar .LOOP
-	JMP	START	; ga naar START
+START: 	LDAA	#4	    ; A=4
+	    LDAB	#2	    ; B=2
+        ABA		        ; A=A+B
+        STAA	$0	    ; sla A op in adres 0
+.LOOP   DECA		    ; A=A-1
+        BNE	    .LOOP	; als A!=0 dan ga naar .LOOP
+        JMP	    START	; ga naar START
 ```
 
 Het gaat te ver om een hele cursus 6800 assembly te geven maar met een beetje programmeer ervaring kun je bekende programmeerzaken vertalen naar assembly.

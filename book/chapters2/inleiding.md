@@ -6,6 +6,12 @@ Als je dit met een echte kast doet moet je bijzonder opletten dat er niets verbr
 ```
 
 
+```{admonition} Waarschuwing
+:class: warning
+Deze workshop is gemaakt met een oudere versie van Ghidra. Waarschijnlijk is de versie van https://github.com/sigurasg/GhidraMC6800 meer bruikbaar.
+```
+
+
 ## Case: Harlem Globetrotters voorzien van oneindige credits.
 
 ### Voorkennis
@@ -36,9 +42,10 @@ Als je dit met een echte kast doet moet je bijzonder opletten dat er niets verbr
 * (https://www.ipdb.org/files/1125/Bally_1979_Harlem_Globetrotters_On_Tour_Manual.pdf)
 * (https://www.vpforums.org/index.php?showtopic=42220&page=1)
 * (http://www.pinball4you.ch/okaegi/pro_soft.html)
-* (https://www.geoffreybrown.com/blog/a-hexdump-program-in-python/)
+* (https://www.geoffreybrown.com/blog/a-hexdump-program-in-python/) bad link
 * (http://www.8bit-era.cz/6800.html)
 * (https://github.com/gnulnulf/pinball-testrom)
 * (https://github.com/gnulnulf/ghidra-pinball)
 * https://github.com/sigurasg/ghidra_scripts
 * https://github.com/gnulnulf/ghidra
+* https://github.com/sigurasg/GhidraMC6800
