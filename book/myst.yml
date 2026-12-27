@@ -1,0 +1,61 @@
+version: 1
+project:
+#  date: 2026-12-25
+  title: Pinball ROM modding
+  authors:
+    - name: Arco van Geest <arco@verseappeltaart.nl>
+  copyright: 2022-2026 Arco van Geest, CC BY 4.0
+  license:
+    content: CC-BY-4.0
+  github: NFVPinball/pinball-rom-workshop
+  bibliography:
+    - references.bib
+  # exports and downloads
+#   exports:
+#     - format: typst
+#       #template: https://github.com/myst-templates/plain_typst_book.git
+#       template: lapreprint-typst
+#       output: exports/book.pdf
+#       id: output-pdf
+# #      cover: images/nfvlogo.svg
+# #      logo: images/nfvlogo.svg
+#       logo_width: 5
+#       ToC_depth: 2
+  toc:
+    - file: intro.md
+    - title: Workshop 1
+      children:
+        - file: chapters1/inleiding.md
+        - file: chapters1/memory_map.md
+        - file: chapters1/hardware_aansturen.md
+        - file: chapters1/assembly.md
+        - file: chapters1/testrom_maken.md
+        - file: chapters1/find_credits.md
+        - file: chapters1/tot_slot1.md
+    - title: Workshop 2
+      children:
+        - file: chapters2/inleiding.md
+        - file: chapters2/build_ghidra.md
+        - file: chapters2/project_aanmaken.md
+        - file: chapters2/memory_map.md
+        - file: chapters2/credits.md
+        - file: chapters2/tot_slot.md
+  abbreviations:
+    NFV: Nederlandse Flipper Vereniging
+    ROM: Read Only Memory
+    PCB: Printed Circuit Board
+    CPU: Central Processing Unit
+    RAM: Random Access Memory
+    MM: Memory Map
+    PIA: Peripheral Interface Adapter
+    MC6800: Motorola 6800 CPU
+    MC6821: Motorola 6821 PIA
+site:      
+  template: book-theme
+  options:
+    favicon: images/favicon.ico
+    style: _static/nfv.css
+    logo: images/nfvlogo.png
+    folders: false
+    hide_authors: true
+    hide_outline: true

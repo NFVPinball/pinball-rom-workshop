@@ -14,10 +14,9 @@ Zet het tweede ram monitor display naar \$200 waar de U8 RAM zit.
 :alt: memory-map
 :class: bg-primary mb-1
 :width: 400px
+:align: left
 ```
 
-````{div} block
-````
 
 
 Je ziet dan iets soortgelijks:
@@ -39,8 +38,7 @@ Het scherm bestaat uit 5 delen:
 De help is via F1 bereikbaar.
 
 De delen die net gewijzigd zijn zijn lichtblauw. 
-````{div} block
-````
+
 Als we in GO mode een credit toevoegen en gelijk daarna naar debug mode gaan zien we een soortgelijk scherm:
 
 ```{image} ../images/credits3.png
@@ -68,8 +66,7 @@ Nu moeten we nog vinden waar de credits beschreven worden. Typisch is dat bij he
 Goed gebruik is om voor ieder volledig experiment de emulator even te resetten zodat het resultaat gemakkelijker te vergelijken is. Dit doe je met [F3]. Wacht tot de emulator volledig gestart is en ga naar debug mode [`]. In de command mode type je:”WP 2B1 W[return]” en “G[return]”. Je hebt nu een watchpoint gemaakt die naar adres 2b1 kijkt en de debugger activeert bij een schrijfactie.
 
 Zodra je met [1] een spel start komt de debugger weer naar voren op het adres NA de schrijfactie. Met [pijl omhoog] kun je het vorige comando zien. Omdat het instructiescherm niet weet wat de start van het commando was kan het soms wat rare instructies geven die weer veranderen met een  [pijl omhoog]. Doe dat dus een paar keer.
-````{div} block
-````
+
 
 ```{image} ../images/credits5.png
 :alt: memory-map
@@ -89,8 +86,7 @@ STA (X+\$5) lijkt niet op iets met 0x2b1. Maar aangezien X hier 0x2AC is en er +
 
 LDX #\$2B1 ziet er goed uit. Als we de BSR van \$5f4a eens vervangen door twee nops? Dat kun je doen door in debug “D 1 5F4A[return]” te typen en dan met [TAB] naar het voormalige RAM1 scherm te gaan en “01 01” te typen. Ga nu weer terug naar GO mode en kijk of het gewerkt heeft.
 
-````{div} block
-````
+
 ```{image} ../images/credits7.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -100,33 +96,47 @@ LDX #\$2B1 ziet er goed uit. Als we de BSR van \$5f4a eens vervangen door twee n
 Reset de emulator met [F3]. Er lijkt niets meer te gebeuren.  Als we kijken zit de emulator in  een lus. 
 
 ## Checksum
+:::::{grid} 1 1 12 12 
+::::{grid-item}
+:columns: 4
 ```{image} ../images/checksum1.png
 :alt: memory-map
 :class: bg-primary mb-1
 :width: 200px
 :align: left
 ```
+::::
+::::{grid-item}
+:columns: 8
+
 Dit is de checksum test die aan het begin uitgevoerd wordt.
 
 Een stukje voor de lus zien we een check of adres \$516E de waarde \$5A5A heeft. Indien dat waar is springt het over de loop heen. We kunnen de BEQ vervangen door een BRA, of 5A5A in dat adres zetten. Omdat het buiten onze rom valt vervangen we de BEQ(27) door BRA(20) op adres 58F0.
 
-Type in de debugger “D 1 58F0” en tab naar dat scherm. Pas de waarde 27 aan in 20. Pas na [return] op de command prompt zal de instructie verspringen.
+::::
 
+::::{grid-item}
+:columns: 6
 ```{image} ../images/checksum2.png
 :alt: memory-map
 :class: bg-primary mb-1
 :width: 300px
-:align: left
+
 ```
 ```{image} ../images/checksum3.png
 :alt: memory-map
 :class: bg-primary mb-1
 :width: 300px
-:align: right
-```
 
-````{div} block
-````
+```
+::::
+
+::::{grid-item}
+:columns: 6
+
+Type in de debugger “D 1 58F0” en tab naar dat scherm. Pas de waarde 27 aan in 20. Pas na [return] op de command prompt zal de instructie verspringen.
+::::
+:::::
 
 
 Wis de watchpoints met WC en ga weer terug naar GO mode [G]. Na de reset met [F3] kun je spellen starten zonder extra credits toe te voegen.
@@ -138,15 +148,14 @@ Het is niet verstandig om de checksum uit te zetten omdat de kast bij slechte ro
 Zet de BEQ (27) weer terug op adres 58f0 zodat de checksum test weer werkt.
 Met “save U6 5800 5fff” kunnen we de aangepaste U6 rom opslaan.
 Om de checksum locaties te vinden en de code beter te doorgronden moet je disassembleren of decompileren. 
-````{div} block
-````
+
 ```{image} ../images/checksum4.png
 :alt: memory-map
 :class: bg-primary mb-1
 :width: 400px
-:align: left
+
 ```
-In de snippet hiernaast zie je op 5800 en 5ff7 codes staan die niet te disassembleren zijn.
+In de snippet zie je op 5800 en 5ff7 codes staan die niet te disassembleren zijn.
 De aanname is dat deze twee addressen dan ook de checksum alignment bytes zijn.
 
 
@@ -154,12 +163,11 @@ De aanname is dat deze twee addressen dan ook de checksum alignment bytes zijn.
 :alt: memory-map
 :class: bg-primary mb-1
 :width: 400px
-:align: left
+
 ```
 
 
-````{div} block
-````
+
 ```{image} ../images/checksum6.png
 :alt: memory-map
 :class: bg-primary mb-1

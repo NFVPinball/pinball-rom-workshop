@@ -1,7 +1,6 @@
 # memory map
 
-````{div} block
-````
+
 ```{image} ../images/memorymap1.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -20,8 +19,7 @@ window -> memory map -> "+" (add)
 \$0200-02FF 5101 NVRAM length=100 (upper 4 bits only! - ROMs expect lower 4 bits to read high)
 
 
-````{div} block
-````
+
 
 
 Om het leven wat gemakkelijker te maken kun je met python scripting dit soort acties uit laten voeren. (deze staan in https://github.com/gnulnulf/ghidra-pinball/ )
@@ -33,8 +31,7 @@ Om het leven wat gemakkelijker te maken kun je met python scripting dit soort ac
 :width: 600px
 ```
 
-````{div} block
-````
+
 ```{image} ../images/memorymap3.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -46,12 +43,10 @@ Na dit script zal al heel wat van de code gedisassembleerd zijn. We kunnen een e
 Kies dezelfde vinkjes als hiernaast en druk op analyze.
 
 
-````{div} block
-````
+
 
 Er zijn nu nog een aantal blokken rood en niet gedisassembleerd.
-````{div} block
-````
+
 ```{image} ../images/memorymap4.png
 :alt: memory-map
 :class: bg-primary mb-1
@@ -77,8 +72,7 @@ Negeer blokken met bijvoorbeeld 41,42,43,44.
 15xx15xx16xx etc -> druk[p] en maak pointer
 
 
-````{div} block
-````
+
 ```{image} ../images/memorymap5.png
 :alt: memory-map
 :class: bg-primary mb-1
