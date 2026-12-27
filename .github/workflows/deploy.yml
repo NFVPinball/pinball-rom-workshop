@@ -40,7 +40,7 @@ jobs:
         run: npm install -g mystmd
 
       - name: Build HTML
-        run: myst build --html book
+        run: cd book ; myst build --html
         
       - name: Upload Output HTML as Artifact
         uses: actions/upload-pages-artifact@v3
